@@ -1,0 +1,1 @@
+import{A as e}from"./index-CntwBPeO.js";var t=e();function n(e){let[n,r]=(0,t.useState)(),i=n;return n!==void 0&&!Object.is(n.seen,e)&&(i=Object.is(n.sent,e)?{...n,seen:e}:void 0,r(i)),[i?.draft,(t,n=e)=>r(t===void 0?void 0:{draft:t,seen:e,sent:n})]}export{n as t};

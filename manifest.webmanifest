@@ -1,0 +1,15 @@
+{
+  "name": "Poker Hand Analyzer",
+  "short_name": "Poker",
+  "description": "Study No-Limit Hold'em: analyse hands, train and track your results.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b6e4f",
+  "theme_color": "#0b6e4f",
+  "icons": [
+    { "src": "./icon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "./icon-192.png", "type": "image/png", "sizes": "192x192" },
+    { "src": "./icon-512.png", "type": "image/png", "sizes": "512x512" }
+  ]
+}

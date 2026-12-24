@@ -1,0 +1,1 @@
+function e(e){let[,t,n,r,i]=/^(\d{4})-(\d{2})-(\d{2})T(\d{2})/.exec(e)??[],a=e.slice(0,10);if(i===void 0||Number(i)>=6)return a;let o=Date.UTC(Number(t),Number(n)-1,Number(r)-1);return new Date(o).toISOString().slice(0,10)}function t(e){let t=e.filter(e=>e.heroName!==void 0),n=t.filter(e=>!e.demo);return n.length>0?n:t}export{t as n,e as t};

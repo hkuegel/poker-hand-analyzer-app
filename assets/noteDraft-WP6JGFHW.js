@@ -1,0 +1,1 @@
+import{_ as e,b as t,h as n,x as r}from"./index-CntwBPeO.js";var i={key:`pha.noteDraft`,version:1,fallback:null,parse:e=>n(e)&&typeof e.id==`string`&&typeof e.note==`string`?{id:e.id,note:e.note}:null},a=()=>e(r,i),o=e=>t(r,i,e);function s(e,n){let o=a();o!==null&&o.id===e&&(n===void 0||n===o.note)&&t(r,i,null)}export{a as i,o as n,i as r,s as t};

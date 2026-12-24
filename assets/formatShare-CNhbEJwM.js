@@ -1,0 +1,1 @@
+var e={tone:`_tone_fr2d4_2`};function t(e){return`${Math.round(e*1e3)/10}%`}export{e as n,t};
