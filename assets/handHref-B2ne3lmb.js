@@ -1,0 +1,1 @@
+import{T as e}from"./index-CCtvpbYZ.js";function t(t,{d:n,view:r}={}){return e(`/tracker/hand/${encodeURIComponent(t)}`,{...n===void 0?{}:{d:String(n)},...r===void 0?{}:{view:r}})}export{t};

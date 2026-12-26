@@ -1,0 +1,1 @@
+var e={key:`pha.howTo`,version:1,fallback:[],parse:e=>Array.isArray(e)?e.filter(e=>typeof e==`string`):void 0};export{e as t};
